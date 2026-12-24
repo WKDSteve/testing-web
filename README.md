@@ -13,8 +13,9 @@ export folder is written by testing.nvim and kept in a separate place.
 
 ## Status
 
-Built from testing-desktop by its workflow `web.yml`, on a tag and by hand. Early development: testing-desktop has no
-release yet.
+Built from testing-desktop by its workflow `web.yml`: after every green CI run of its `main` when the page changed, on a
+tag and by hand. The commit it was built from stands in the subject of the last commit of `testing.html`
+(`git log -1 --format=%s -- testing.html`). Early development: testing-desktop has no release yet.
 
 ## Use
 
