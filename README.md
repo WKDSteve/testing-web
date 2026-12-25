@@ -32,7 +32,8 @@ git clone https://github.com/WKDSteve/testing-web.git
    picker).
 4. The page reads the folder again when the tab gets focus, or within 30 seconds. It never writes into it.
 
-The page only reads. It does not start test runs, does not fetch CI results and needs no token: what it shows is as
+From an export the page only reads; only its test case editor writes, the case files of a folder you choose for it
+(Chrome). It does not start test runs, does not fetch CI results and needs no token: what it shows is as
 old as the last export. Links to CI runs open GitHub in a new tab; that is a plain link, not a request of the page.
 
 Every local HTML file in Chrome shares the origin `file://`, so open no other local page you do not trust in the same
